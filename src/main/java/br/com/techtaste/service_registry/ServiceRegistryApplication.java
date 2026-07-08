@@ -33,6 +33,7 @@ public class ServiceRegistryApplication {
 	 * @param args Argumentos de linha de comando passados durante a execução
 	 *             da aplicação, que podem ser utilizados para configurações
 	 *             específicas ou parâmetros de ambiente.
+	 * 
 	 */
 
 	public static void main(String[] args) {
